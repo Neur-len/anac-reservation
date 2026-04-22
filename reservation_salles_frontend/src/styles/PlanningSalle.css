@@ -1,0 +1,107 @@
+/* Fichier : PlanningSalle.css */
+
+/* --- Styles généraux pour simuler l'aspect Grille --- */
+
+/* Masquer le contenu de la colonne des heures pour ne garder que la colonne du jour */
+.custom-timegrid-view .fc-timegrid-axis {
+    visibility: hidden; /* Cache le texte de l'heure */
+    width: 0 !important; /* Réduit la largeur de la colonne */
+    padding: 0 !important;
+}
+/* S'assurer que la colonne est physiquement absente du calcul de largeur */
+.custom-timegrid-view .fc-timegrid-cols table {
+    margin-left: -5px; /* Compense la légère marge interne restante */
+}
+
+/* Style de la colonne des heures à gauche (pour afficher le 03:00, 09:00, etc.) */
+/* NOTE: C'est la seule colonne qui DOIT rester visible et non masquée par .fc-timegrid-axis */
+.custom-timegrid-view .fc-timegrid-slot-label-frame {
+    /* Style pour le label 09:00, 10:00, etc. */
+    text-align: right;
+    padding-right: 10px;
+    font-weight: bold;
+    height: 100%;
+}
+/* Déplacez le label pour qu'il ne soit pas masqué par le slot */
+.custom-timegrid-view .fc-timegrid-slot-label {
+    position: relative;
+    top: -50%;
+    transform: translateY(50%);
+}
+
+/* --- Styles pour les En-têtes (Jours) --- */
+
+/* Style des en-têtes (lundi 6 mai, etc.) */
+.custom-timegrid-view .fc-col-header {
+    background-color: transparent; /* Pas de fond bleu pour l'en-tête */
+    border: none;
+}
+.custom-timegrid-view .fc-col-header-cell {
+    border: 1px solid #ccc; /* Bordure pour séparer les jours */
+    border-bottom: none;
+    border-right: none;
+    background-color: #f0f0f0; /* Fond légèrement gris/blanc pour l'en-tête */
+    padding: 0;
+}
+.custom-timegrid-view .fc-col-header-cell:last-child {
+    border-right: 1px solid #ccc;
+}
+.custom-timegrid-view .fc-col-header-cell-cushion {
+    text-align: center;
+    padding: 10px 0;
+    color: #333; /* Couleur de texte sombre */
+    font-weight: bold;
+}
+
+/* --- Styles pour les Cellules et Événements --- */
+
+/* Appliquer les bordures et la hauteur aux cellules (slots) */
+.custom-timegrid-view .fc-timegrid-slot-lane {
+    height: 40px !important; /* Hauteur fixe comme dans votre design */
+    border: 1px solid #ccc;
+    border-right: none;
+    border-bottom: none;
+}
+.custom-timegrid-view .fc-timegrid-col:last-child .fc-timegrid-slot-lane {
+    border-right: 1px solid #ccc;
+}
+.custom-timegrid-view .fc-timegrid-slot-lane:last-child {
+    border-bottom: 1px solid #ccc;
+}
+
+/* Styles pour que l'événement remplisse l'espace (effet bouton) */
+.custom-timegrid-view .fc-event {
+    margin: 2px;
+    height: calc(100% - 4px) !important;
+    width: calc(100% - 4px) !important;
+    border-radius: 4px;
+    cursor: default;
+    /* Les couleurs de fond sont gérées par votre JS (p.est_libre) */
+}
+
+/* Styles pour le conteneur du calendrier (pour la bordure extérieure) */
+.custom-timegrid-view.fc .fc-view-harness {
+    border: 1px solid #ccc;
+    border-top: none; /* La bordure supérieure sera assurée par l'en-tête */
+    border-radius: 0 0 4px 4px;
+    overflow: hidden;
+}
+
+/* --- Styles pour la Barre de Navigation (headerToolbar) --- */
+
+.custom-timegrid-view .fc-toolbar {
+    /* Cache la toolbar par défaut de FullCalendar pour la remplacer par un composant React stylisé */
+    display: none;
+}
+
+.fc-timegrid-col {
+  padding-left: 2px;
+  padding-right: 2px;
+}
+
+.fc-event {
+  margin-bottom: 2px; /* espace entre les événements */
+}
+.fc-day-past {
+  display: none !important;
+}

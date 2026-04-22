@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Notification de réservation</title>
+</head>
+<body>
+    <h2>Bonjour {{ username }},</h2>
+
+    <p>Votre réservation de la salle <strong>{{ salle }}</strong> le <strong>{{ date }}</strong> à <strong>{{ heure }}</strong> a été <strong>{{ statut }}</strong>.</p>
+
+    {% if motif %}
+    <p>Motif du refus : {{ motif }}</p>
+    {% endif %}
+
+    <p>Pour voir le détail, cliquez ici :</p>
+    <p><a href="{{ lien }}" target="_blank">Voir mon tableau de bord</a></p>
+
+    <br>
+    <p>Cordialement,</p>
+    <p>L’équipe ANAC</p>
+</body>
+</html>

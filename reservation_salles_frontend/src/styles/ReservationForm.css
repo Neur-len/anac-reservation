@@ -1,0 +1,245 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f4f4;
+  /* max-width: 800px;
+  justify-content: center;
+  display: flex; */
+}
+
+/* .form-wrapper {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #e5e7eb, #f9fafb);
+}
+
+.form-box {
+  background-color: white;
+  padding: 40px 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.05);
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+}
+
+.form-box h2 {
+  color: #4b0082;
+  font-size: 22px;
+  margin-bottom: 20px;
+} */
+.form-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  background-color: #f5f5f5;
+  
+  
+  
+}
+
+.form-box {
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 700px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  text-align: center;
+  color: #023b86;
+  margin-bottom: 30px;
+}
+
+.form-group {
+ display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.required {
+  color: red;
+}
+.form-input,
+.form-select,
+.react-datepicker-wrapper input {
+  height: 45px;
+  padding: 12px 14px;
+  font-size: 15px;
+  border: 1px solid rgb(56, 4, 169) ! important;
+  border-radius: 20px !important;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.form-select {
+  height: 45px;
+  padding: 12px 14px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 100%;
+  box-sizing: border-box;
+  margin-left: 10px;
+}
+
+.error-msg {
+  color: red;
+  margin-top: 5px;
+}
+
+.horaire-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.horaire-item {
+  background: #f0f4f8;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.horaire-item input {
+  margin: 0;
+  
+}
+
+.submit-button {
+  width: 100%;
+  background-color: #023b86;
+  color: white;
+  font-weight: bold;
+  padding: 14px;
+  border: none;
+  border-radius: 20px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-left: 6px;
+}
+
+.submit-button:hover {
+  background-color: #021c42;
+}
+
+.confirmation {
+  margin-top: 20px;
+  padding: 10px;
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+  border-radius: 5px;
+  text-align: center;
+}
+label {
+  margin-bottom: 8px;
+  font-weight: bold;
+  margin-left: 6px;
+}
+
+
+/* Modal */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  width: 300px;
+  text-align: center;
+}
+
+/* 
+.error {
+  background-color: #fee2e2;
+  color: #b91c1c;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  margin-bottom: 16px;
+} */
+/* 
+.confirmation {
+  background-color: #d1fae5;
+  color: #065f46;
+  padding: 12px;
+  margin-top: 20px;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.réserver-button{
+  background-color: #27497b;
+  color: white;
+  border: none;
+  padding: 12px;
+  width: 100%;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s ease-in-out;
+
+} */
+
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.form-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.form-group.half {
+  flex: 1 1 48%;
+}

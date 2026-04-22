@@ -1,0 +1,48 @@
+
+services:
+  db:
+    image: postgres:15
+    container_name: reservation_db
+    environment:
+      - POSTGRES_DB=${POSTGRES_DB:-reservation_anac_salle}
+      - POSTGRES_USER=${POSTGRES_USER:-postgres}
+      - POSTGRES_PASSWORD=${POSTGRES_PASSWORD:-postgres}
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+
+  backend:
+    build:
+      context: ./backend_reservation
+      dockerfile: Dockerfile
+    container_name: reservation_backend
+    # env_file:
+    #   - ./.env
+    environment:
+      - DJANGO_DEBUG=${DJANGO_DEBUG:-0}
+      - DJANGO_ALLOWED_HOSTS=${DJANGO_ALLOWED_HOSTS:-localhost,127.0.0.1}
+      - DATABASE_ENGINE=django.db.backends.postgresql
+      - DATABASE_NAME=${POSTGRES_DB:-reservation_anac_salle}
+      - DATABASE_USER=${POSTGRES_USER:-postgres}
+      - DATABASE_PASSWORD=${POSTGRES_PASSWORD:-postgres}
+      - DATABASE_HOST=db
+      - DATABASE_PORT=5432
+    depends_on:
+      - db
+    ports:
+      - "8000:8000"
+
+  frontend:
+    build:
+      context: ./reservation_salles_frontend
+      dockerfile: Dockerfile
+    container_name: reservation_frontend
+    ports:
+      - "8080:80"
+
+volumes:
+  db_data:
+
+
+

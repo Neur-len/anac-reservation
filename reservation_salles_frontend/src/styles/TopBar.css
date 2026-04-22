@@ -1,0 +1,29 @@
+.topbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color:white;
+  padding: 12px 24px;
+  color: white;
+  height: 80px;
+  border-bottom: 5px solid #083866;
+}
+
+.logo-anac {
+  height: 200px;
+}
+
+.topbar-right button {
+  background-color: red;
+  color:#ffffff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.topbar-right button:hover {
+  background-color: #5d0202;
+}
+

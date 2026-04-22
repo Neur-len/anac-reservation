@@ -1,0 +1,222 @@
+
+.login-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f4f7fc;
+}
+
+.login-box {
+  display: flex;
+  width: 100%;
+  max-width: 1000px;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Partie gauche */
+.login-right,.login-left {
+  flex : 1;
+  padding : 40px;
+}
+
+.login-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;     /* ✅ centre horizontalement */
+  justify-content: center; /* ✅ centre verticalement si tu veux */
+  text-align: center;
+  width: 40%;
+  background-color: #fbfdfe;
+  /* flex: 1;
+  padding : 30px; */
+}
+
+.illustration {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;           /* ✅ centre au cas où align-items ne s’applique pas */
+}
+
+
+
+/* Partie droite */
+.login-right {
+  /* flex: 1; */
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  /* padding: 30px; */
+}
+
+.login-right h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.login-right form {
+  width: 100%;
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.login-right input {
+  padding: 10px;
+  font-size: 14px;
+  border: 1px solid rgb(3, 177, 3);
+  border-radius: 20px;
+  margin-bottom: 1px;
+  width: 100%;
+
+  
+}
+
+.input-field {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 15px;
+  border: 5px solid #003366;
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+
+.input-wrapper {
+  position: relative;
+  width: 100%;
+  
+}
+
+.input-wrapper input {
+  padding-right: 2.5rem; /* espace pour l’icône */
+}
+
+input:focus {
+  outline: 1px solid rgb(2, 139, 2);; /* Bordure bleue lors du clic */
+}
+
+.eye-icon {
+  position: absolute;
+  top: 34% !important;
+  right: 10px !important;
+  transform: translateY(-50%);
+  color: gray;
+  cursor: pointer;
+  font-size: 16px;
+  height: 16px;
+  width: 14px;
+
+}
+
+.button-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 2px;
+}
+
+.button-wrapper button {
+  padding: 10px 20px;
+  background-color: rgb(3, 177, 3);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-left: 30px;
+  width : 100%;
+  
+}
+input[type="password"]::-ms-reveal,
+input[type="password"]::-ms-clear {
+  display: none;
+}
+
+input[type="password"]::-webkit-contacts-auto-fill-button,
+input[type="password"]::-webkit-credentials-auto-fill-button {
+  display: none !important;
+}
+
+input[type="password"]::-webkit-textfield-decoration-container {
+  display: none !important;
+}
+
+.logos-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 15px;
+  border-radius: 4px;
+}
+
+.logos-side-by-side {
+  min-height: unset !important;
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  height: 100%;
+}
+
+.logo-ministere, .logo-anac {
+  max-height: 100%;
+  object-fit: contain;
+  transition: all 0.3s ease; /* Pour un effet fluide si vous changez la taille */
+}
+
+/* Ajustements spécifiques */
+.logo-anac {
+  margin-top: 20px !important; /* Micro-ajustement vertical */
+  width: 120px !important;
+  transform: scale(1.5) !important;
+  transform-origin: left-center;
+  margin-right: 15px !important;
+  display: block !important;
+  height: 500px !important;
+  margin-top: -30px !important;
+}
+
+.logo-ministere {
+  height : 120px ! important ;/* Micro-ajustement vertical */
+  width :auto !important;
+}
+
+@media (max-width: 768px) {
+  .login-box {
+    flex-direction: column; /* ✅ superpose les deux blocs */
+    width: 90%;
+    margin: 20px auto;
+    border-radius: 10px;
+  }
+
+  .login-left,
+  .login-right {
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+
+  
+
+  .login-right form {
+    max-width: 100%;
+    padding: 0 10px;
+  }
+
+  .button-wrapper button {
+    width: 100%;
+    margin-left: 30px;
+    padding: 10px;
+  }
+
+  .eye-icon {
+    right: 10px;
+  }
+}
+

@@ -1,0 +1,23 @@
+.user-status {
+  color: white;
+  font-size: 0.9rem;
+  padding-right: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.user-status .user-role {
+  color: #dcdcdc;
+  font-style: italic;
+}
+
+.user-status .not-connected {
+  color: #4e0356;
+}
+
+.user-status {
+  font-size: 0.9rem;
+  color: white;
+  padding: 0 10px;
+}

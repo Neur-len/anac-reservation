@@ -1,0 +1,216 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #083866;
+  border-bottom: 1px solid #ccc;
+  padding: 10px 20px;
+  height: 70px;
+  
+}
+.logout-button {
+ background-color: #083866 !important;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  width: 40px;
+
+
+}
+
+.logout-button:hover {
+  background-color: #011222;
+  width: 60px;
+}
+.navbar-left {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 18px;
+  color: #fbfbfc;
+}
+
+
+.navbar-left {
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logo-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logo-img {
+  height: 130px; /* ou 60px si tu veux agrandir */
+  margin-bottom: 4px;
+  width: 130px; /* Ajuste la largeur selon tes besoins */
+}
+
+.logo-text {
+  font-size: 13px;
+  font-weight: bold;
+  color: #f6f7f7; /* bleu ANAC */
+  text-decoration: none ;
+
+}
+.navbar-center {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start; /* ou 'center' si tu veux centrer toute la barre */
+  gap: 2px; /* 10px peut être trop serré, 20px donne un bon équilibre */
+  flex-wrap: nowrap; /* empêche les éléments de passer à la ligne */
+}
+
+.navbar-center a,
+.navbar-center .dropbtn {
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 8px 12px;
+  display: inline-block;
+  white-space: nowrap;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.mon-profil {
+position: relative;
+top: 8px; /* descend légèrement le lien */
+font-size: 16px;
+margin-left: -50px;
+}
+
+.dropdown-content a {
+  white-space: nowrap;
+}
+
+
+/* Dropdown container */
+.dropdown {
+  position: relative;
+}
+
+/* Dropdown button style */
+.dropbtn {
+  background-color: transparent;
+  color: white;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+  font-size: 16px;
+}
+
+/* Dropdown content (hidden by default) */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: white;
+  min-width: 180px;
+  box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+/* Dropdown links */
+.dropdown-content a {
+  color: #083866;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+/* Show the dropdown on hover */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* Hover effect */
+.dropdown-content a:hover {
+  background-color: #f0f0f0;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.user-session {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  padding-right: 20px;
+}
+
+.user-initials {
+  font-weight: bold;
+  color: white;
+  font-size: 16px;
+  background-color: transparent;
+
+}
+
+.avatar{
+  display : none !important;
+}
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    padding: 10px;
+  }
+
+  .navbar-left {
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .logo-img {
+    width: 80px;
+    height: auto;
+  }
+
+  .logo-text {
+    font-size: 11px;
+    text-align: center;
+  }
+
+  .navbar-center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+  }
+
+  .navbar-center a {
+    margin: 0;
+    font-size: 14px;
+    font-weight: normal;
+  }
+
+  .navbar-right {
+    margin-top: 10px;
+    justify-content: center;
+  }
+
+  .user-session {
+    padding-right: 0;
+    justify-content: center;
+  }
+
+  .logout-button {
+    width: auto;
+    font-size: 14px;
+  }
+}

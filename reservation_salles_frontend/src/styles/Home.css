@@ -1,0 +1,234 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: sans-serif;
+}
+
+.home-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: white;
+  width: 100%;
+}
+
+/* ---------- HEADER ---------- */
+.header {
+  background-color:white;
+  color: white;
+  padding: 10px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h1 {
+  font-size: 18px;
+  margin: 0;
+}
+
+/* corrige la largeur excessive */
+.signin-button {
+  background-color: #033d74;
+  color: white;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  width: fit-content;
+}
+
+/* ---------- MAIN ---------- */
+.main-content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.text-section {
+  max-width: 600px;
+}
+
+.text-section h2 {
+  font-size: 26px;
+  color: #1f2937;
+  margin-bottom: 10px;
+}
+
+.highlight {
+  color: #083866;
+}
+
+.sub-highlight {
+  color: #6b7280;
+}
+
+.text-section p {
+  font-size: 14px;
+  color: #374151;
+  margin-bottom: 20px;
+}
+.get-started {
+  background-color: #083866;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.get-started:hover {
+  background-color: #062a4d; /* version un peu plus foncée au survol */
+}
+
+
+/* ---------- WAVES ---------- */
+.wave-bottom {
+  width: 100%;
+  overflow: hidden;
+  line-height: 0;
+  background: white;
+}
+
+.wave-bottom svg {
+  display: block;
+  width: 100%;
+  height: 100px;
+}
+
+/* ---------- FOOTER ---------- */
+.footer {
+  background-color: #083866;
+  color: white;
+  text-align: center;
+  padding: 12px;
+  font-size: 14px;
+}
+
+.sub-navbar {
+  background-color: #083866;
+  padding: 10px 0;
+  text-align: center;
+}
+
+.sub-navbar nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+.sub-navbar nav a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive design pour Home.css */
+@media (max-width: 1024px) {
+  .main-content {
+    padding: 30px 10px;
+  }
+  .text-section h2 {
+    font-size: 22px;
+  }
+  .text-section {
+    max-width: 90vw;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px 8px;
+  }
+  .header h1 {
+    font-size: 16px;
+    margin-bottom: 8px;
+  }
+  .signin-button {
+    font-size: 13px;
+    padding: 7px 12px;
+    margin-top: 6px;
+  }
+  .main-content {
+    flex-direction: column;
+    padding: 18px 4px;
+  }
+  .text-section h2 {
+    font-size: 18px;
+  }
+  .text-section p {
+    font-size: 13px;
+  }
+  .get-started {
+    padding: 8px 14px;
+    font-size: 13px;
+  }
+  .wave-bottom svg {
+    height: 60px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    padding: 6px 2px;
+  }
+  .header h1 {
+    font-size: 13px;
+  }
+  .signin-button {
+    font-size: 12px;
+    padding: 6px 8px;
+  }
+  .main-content {
+    padding: 8px 2px;
+  }
+  .text-section h2 {
+    font-size: 15px;
+  }
+  .text-section p {
+    font-size: 12px;
+  }
+  .get-started {
+    padding: 7px 10px;
+    font-size: 12px;
+    width: 100%;
+  }
+  .wave-bottom svg {
+    height: 40px;
+  }
+  .footer {
+    font-size: 12px;
+    padding: 8px;
+  }
+  .sub-navbar nav a {
+    margin: 0 8px;
+    font-size: 12px;
+  }
+}
+/* ...existing code... */
+
+@media (max-width: 480px) {
+  .home-container,
+  .main-content,
+  .text-section {
+    width: 100vw;
+    max-width: 100vw;
+    box-sizing: border-box;
+    overflow-x: hidden;
+  }
+  body, html {
+    overflow-x: hidden;
+  }
+}

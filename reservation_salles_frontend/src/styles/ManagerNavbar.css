@@ -1,0 +1,111 @@
+/* .manager-navbar {
+  background-color: #4B0082;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 30px;
+  color: white;
+}
+
+.manager-navbar-left {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.manager-navbar-left img {
+  height: 50px;
+  margin-right: 10px;
+}
+
+.manager-navbar-left .slogan {
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+}
+
+.manager-navbar-center a {
+  margin: 0 15px;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.manager-navbar-center a:hover {
+  text-decoration: underline;
+}
+
+.manager-navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.user-status {
+  margin-right: 10px;
+}
+
+.btn-connexion,
+.btn-deconnexion {
+  background-color: #9900cc;
+  border: none;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-connexion:hover,
+.btn-deconnexion:hover {
+  background-color: #aa00dd;
+}
+
+.manager-user-dropdown {
+  margin-top: auto;
+  padding: 20px;
+  border-top: 1px solid #ccc;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.user-initials {
+  width: 32px;
+  height: 32px;
+  background-color:  #170127;
+  color: white;
+  border-radius: 50%;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 8px;
+}
+.manager-user-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border-top: 1px solid #ccc;
+  margin-top: auto;
+}
+
+.logout-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background-color: #c0392b;
+} */

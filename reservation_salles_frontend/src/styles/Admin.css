@@ -1,0 +1,223 @@
+.admin-container {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.admin-container h2 {
+  text-align: center;
+  color: #083866;
+  margin-bottom: 20px;
+}
+
+.btn-ajouter {
+  background-color: #083866;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.btn-ajouter:hover {
+  background-color: #052944;
+}
+
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  margin-top: 10px;
+}
+
+.user-table th, .user-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+}
+
+.user-table th {
+  background-color: #083866;
+  color: white;
+  font-weight: 600;
+}
+
+.user-table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.btn-delete {
+  background-color: #dc3545;
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.btn-delete:hover {
+  background-color: #b02a37;
+}
+
+/* MODAL */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal-content {
+  background-color: white;
+  padding: 25px;
+  border-radius: 8px;
+  width: 400px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.modal-content h3 {
+  margin-top: 0;
+  text-align: center;
+  color: #083866;
+}
+
+.modal-content input,
+.modal-content select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.modal-content button {
+  padding: 10px;
+  background-color: #083866;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.modal-content button:hover {
+  background-color: #052944;
+}
+
+.close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #888;
+}
+
+.close:hover {
+  color: black;
+}
+
+
+.search-bar-user {
+  width: 250px;
+  padding: 8px 12px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  border: 1px solid #083d6b;
+  border-radius: 8px;
+  float: right;
+  margin-top: -1px; /* ajuste selon ta mise en page */
+  margin-right: 10px;
+}
+/* Responsive design pour mobile, tablette, laptop et desktop */
+@media (max-width: 1024px) {
+  .admin-container {
+    max-width: 95vw;
+    padding: 12px;
+  }
+  .modal-content {
+    width: 90vw;
+    min-width: 250px;
+    padding: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .admin-container {
+    margin: 10px auto;
+    padding: 8px;
+    border-radius: 0;
+    box-shadow: none;
+  }
+  .admin-container h2 {
+    font-size: 1.3rem;
+    margin-bottom: 12px;
+  }
+  .btn-ajouter {
+    padding: 8px 12px;
+    font-size: 13px;
+    margin-bottom: 12px;
+  }
+  .user-table th, .user-table td {
+    padding: 8px;
+    font-size: 13px;
+  }
+  .modal-content {
+    width: 98vw;
+    padding: 10px;
+    border-radius: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .admin-container {
+    padding: 2px;
+    margin: 0;
+  }
+  .admin-container h2 {
+    font-size: 1rem;
+  }
+  .btn-ajouter {
+    width: 100%;
+    font-size: 12px;
+    padding: 8px 0;
+  }
+  .user-table {
+    font-size: 12px;
+    min-width: unset;
+    overflow-x: auto;
+    display: block;
+  }
+  .user-table th, .user-table td {
+    padding: 6px;
+    font-size: 12px;
+    word-break: break-word;
+  }
+  .modal-content {
+    width: 100vw;
+    min-width: unset;
+    padding: 6px;
+    font-size: 13px;
+  }
+  .close {
+    top: 5px;
+    right: 8px;
+    font-size: 18px;
+  }
+}
+

@@ -1,0 +1,52 @@
+.salles-container {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.salles-title {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #f5f7f9;
+  font-weight: bold;
+  
+}
+
+.salles-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.salle-card {
+  background-color: #083866;
+  border: 1px solid #ddd;
+  padding: 15px 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease-in-out;
+}
+
+.salle-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.salle-nom {
+  font-size: 18px;
+  font-weight: 600;
+  color: #fbfafa;
+  margin-bottom: 8px;
+
+}
+
+.salle-capacite {
+  font-size: 14px;
+  color: #fdfbfb;
+  text-align: center;
+}

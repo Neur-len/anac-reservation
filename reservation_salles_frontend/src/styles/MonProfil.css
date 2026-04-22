@@ -1,0 +1,57 @@
+.profil-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #f8f9fa;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+.profil-card {
+  text-align: left;
+  margin-top: 20px;
+}
+
+.profil-card p {
+  font-size: 16px;
+  margin: 8px 0;
+}
+
+button {
+  margin-top: 30px;
+  background-color: #023b86;
+  color: white;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  
+}
+.profil-button {
+  display : flex;
+  justify-content: space-between;
+  margin-top: 30px;
+  padding-inline : 0 40px;
+  
+}
+.profil-btn {
+  background-color:green !important;
+  
+}
+
+.profil-btn:hover {
+  background-color: rgb(1, 65, 49) !important;
+
+}
+.profil-btn, .deconnexion-btn {
+  background-color: red;
+  color : white;
+  padding : 10px 20px;
+  border : none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  width: 220px;
+}

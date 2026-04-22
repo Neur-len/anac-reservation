@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*/__pycache__/
+*/*/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+venv/
+.env
+
+# Django
+db.sqlite3
+
+# Node
+node_modules/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker (optional)
+*.log
+
+# Save from old Structure
+._delete
